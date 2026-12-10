@@ -9,19 +9,37 @@ I build small, tested security tools and document what they *don't* do as carefu
 
 ---
 
-## Featured projects
+## Detection & response
 
 | Project | What it does | Status |
 |---|---|---|
 | [**cerberus**](https://github.com/thibaultpy2006-ai/cerberus) | SSH decoy → explainable incident scoring mapped to MITRE ATT&CK → automatic blocking with nftables, behind safety guardrails | `v2` · 58 tests · demo on an isolated network |
-| [**mailauth-check**](https://github.com/thibaultpy2006-ai/mailauth-check) | Passive SPF / DKIM / DMARC check from public DNS only — no intrusive request to the target | `v0.1` · 27 tests · CLI + Python library |
 
 ```text
-cerberus        attacker ──▶ SSH decoy ──▶ event log ──▶ ATT&CK scoring ──▶ guardrails ──▶ nftables block
-mailauth-check  domain   ──▶ public DNS (SPF · DKIM · DMARC) ──▶ findings + remediation hints
+attacker ──▶ SSH decoy ──▶ event log ──▶ ATT&CK scoring ──▶ guardrails ──▶ nftables block
 ```
 
-**Why these two?** One covers the *inside* of a network (detect an intruder, explain the score, contain automatically). The other covers what a company exposes to the *outside* (is its email domain spoofable?). That is the same split as my work: blue team on one side, attack surface on the other.
+## Passive EASM toolkit
+
+Three small CLIs that look at a company the way an attacker would from the outside — **without sending a single intrusive request** to its servers. They are the open-source side of what Aurveil does for clients.
+
+| Project | Attack surface | Data source |
+|---|---|---|
+| [**mailauth-check**](https://github.com/thibaultpy2006-ai/mailauth-check) | Email spoofing: SPF, DKIM, DMARC | public DNS |
+| [**subcertwatch**](https://github.com/thibaultpy2006-ai/subcertwatch) | Forgotten subdomains, with baseline diffing for monitoring | Certificate Transparency (crt.sh) |
+| [**headercheck**](https://github.com/thibaultpy2006-ai/headercheck) | Missing HTTP security headers (HSTS, CSP, clickjacking…) | one GET request, like a browser |
+
+```text
+            ┌─ mailauth-check ─▶ can its domain be spoofed by email?
+company ────┼─ subcertwatch   ─▶ which subdomains has it forgotten?
+            └─ headercheck    ─▶ are its websites hardened?
+```
+
+All three offer `--json` output and are tested offline, with fake DNS, crt.sh or HTTP data.
+
+## Side project
+
+- [**cyberglobe**](https://github.com/thibaultpy2006-ai/cyberglobe) — live 3D globe of ransomware claims and actively exploited vulnerabilities (CISA KEV), built on public feeds only. FastAPI + WebSocket + CesiumJS.
 
 ## Currently
 
