@@ -2,10 +2,10 @@
 
 **Defensive security · detection & incident response · external attack surface**
 
-BTS CIEL apprentice at Angers Loire Métropole (France) and founder of [Aurveil](https://aurveil-cyber.fr), an external attack surface audit service for small and medium businesses.
+Cybersecurity apprentice (BTS CIEL) at Angers Loire Métropole, France, and founder of [Aurveil](https://aurveil-cyber.fr), an external attack surface audit service for small and medium businesses.
 I build small, tested security tools and document what they *don't* do as carefully as what they do.
 
-🇫🇷 French (native) · 🇬🇧 English (C2) · 🇪🇸 Spanish (C2)
+**Languages:** French (native) · English (C2) · Spanish (C2)
 
 ---
 
@@ -21,33 +21,33 @@ cerberus        attacker ──▶ SSH decoy ──▶ event log ──▶ ATT&C
 mailauth-check  domain   ──▶ public DNS (SPF · DKIM · DMARC) ──▶ findings + remediation hints
 ```
 
+**Why these two?** One covers the *inside* of a network (detect an intruder, explain the score, contain automatically). The other covers what a company exposes to the *outside* (is its email domain spoofable?). That is the same split as my work: blue team on one side, attack surface on the other.
+
 ## Currently
 
-- **Aurveil** — modular EASM scanner in Python (FastAPI) producing prioritised audit reports. Always run under a written mandate; the code stays private because it serves client engagements.
-- **Studies** — BTS CIEL (2026–2028), preparing **BTL1** and **AZ-900**, practising on TryHackMe, Hack The Box and PortSwigger Web Security Academy.
+- **Aurveil** — modular EASM scanner in Python (FastAPI) producing prioritised audit reports for SMEs. Always run under a written mandate; the code stays private because it serves client engagements.
+- **Studies** — BTS CIEL, cybersecurity track (2026–2028), apprenticeship in a local government IT environment.
+- **Home lab** — isolated VMware network (Kali + Windows target) to practise attack and detection without touching anything real.
+
+## Learning path
+
+| Done / ongoing | Next |
+|---|---|
+| TryHackMe · Hack The Box · PortSwigger Web Security Academy | **BTL1** (Blue Team Level 1) |
+| Python scripting, Linux, networking | **AZ-900** (Azure Fundamentals) |
 
 ## Toolbox
 
-- **Code** Python · FastAPI · SQLAlchemy · Git · Docker
-- **Systems & network** Linux · nftables · Wireshark · Nmap
-- **Security** Burp Suite · MITRE ATT&CK
+- **Code** — Python · FastAPI · SQLAlchemy · Git · Docker
+- **Systems & network** — Linux · nftables · Wireshark · Nmap
+- **Security** — Burp Suite · MITRE ATT&CK
 
 ## How I work
 
-- I use AI assistants to write code. I review it, test it, and only publish what passes.
-- Every public project states its **limits** in its README.
-- Anything offensive happens in an isolated lab or under written authorisation — nothing else.
+- **AI-assisted, human-checked.** I use AI assistants to write code; I review it, test it, and only publish what passes.
+- **Limits first.** Every public project says what it does *not* cover.
+- **Authorisation only.** Anything offensive happens in an isolated lab or under written permission — nothing else.
 
 ## Contact
 
-📧 thibault.py@aurveil-cyber.fr · 🌐 [aurveil-cyber.fr](https://aurveil-cyber.fr)
-
-<details>
-<summary>🇫🇷 En français</summary>
-
-Étudiant en BTS CIEL en alternance à Angers Loire Métropole et fondateur d'Aurveil, un service d'audit de surface d'attaque externe pour les PME.
-Je construis de petits outils de sécurité testés, et j'écris leurs limites aussi clairement que leurs fonctions.
-Projets publics : **cerberus** (leurre SSH, scoring ATT&CK, blocage nftables) et **mailauth-check** (contrôle passif SPF/DKIM/DMARC).
-Contact : thibault.py@aurveil-cyber.fr
-
-</details>
+Email: thibault.py@aurveil-cyber.fr · Website: [aurveil-cyber.fr](https://aurveil-cyber.fr)
