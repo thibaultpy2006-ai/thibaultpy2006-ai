@@ -5,7 +5,7 @@
 Cybersecurity apprentice (BTS CIEL) at Angers Loire Métropole, France, and founder of [Aurveil](https://aurveil-cyber.fr), an external attack surface audit service for small and medium businesses.
 I build small, tested security tools and document what they *don't* do as carefully as what they do.
 
-**Languages:** French (native) · English (C2) · Spanish (C2)
+**Languages:** French (native) · English (fluent) · Spanish (fluent)
 
 ---
 
@@ -43,7 +43,7 @@ All three offer `--json` output and are tested offline, with fake DNS, crt.sh or
 
 ## Currently
 
-- **Aurveil** — modular EASM scanner in Python (FastAPI) producing prioritised audit reports for SMEs. Always run under a written mandate; the code stays private because it serves client engagements.
+- **Aurveil** — modular EASM scanner in Python (FastAPI) producing prioritised audit reports for SMEs. Active testing only under a written mandate; pre-sales checks are limited to publicly available information. The code stays private because it serves client engagements.
 - **Studies** — BTS CIEL, cybersecurity track (2026–2028), apprenticeship in a local government IT environment.
 - **Home lab** — isolated VMware network (Kali + Windows target) to practise attack and detection without touching anything real.
 
