@@ -47,6 +47,10 @@ All three offer `--json` output and are tested offline, with fake DNS, crt.sh or
 - **Studies** — BTS CIEL, cybersecurity track (2026–2028), apprenticeship in a local government IT environment.
 - **Home lab** — isolated VMware network (Kali + Windows target) to practise attack and detection without touching anything real.
 
+## Write-ups
+
+- [**WannaCry static analysis**](writeups/wannacry-static-analysis.md) — metadata spoofing, entropy, embedded-resource extraction, C2 config decoding and ransom-note recovery from a real, neutralized WannaCry sample in an isolated lab.
+
 ## Learning path
 
 | Done / ongoing | Next |
