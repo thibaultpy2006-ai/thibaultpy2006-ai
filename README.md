@@ -46,10 +46,11 @@ All three offer `--json` output and are tested offline, with fake DNS, crt.sh or
 - **Aurveil** — modular EASM scanner in Python (FastAPI) producing prioritised audit reports for SMEs. Active testing only under a written mandate; pre-sales checks are limited to publicly available information. The code stays private because it serves client engagements.
 - **Studies** — BTS CIEL, cybersecurity track (2026–2028), apprenticeship in a local government IT environment.
 - **Home lab** — isolated VMware network (Kali + Windows target) to practise attack and detection without touching anything real.
+- **Local AI pentest agent** (private repo) — a local LLM (Ollama, Qwen 2.5), never a hosted one, proposes the next recon/exploitation step from the current session state, under a hard-coded scope guard that confines it to lab-only IP ranges and refuses anything else outright. Still at the evaluation stage: a fixed set of simulated scenarios (including a prompt-injection trap) scores the model's suggestions automatically; it has not yet been run end-to-end against a live lab target (Juice Shop / Metasploitable). On a real mandate target, the model only proposes — a human reviews and executes.
 
 ## Write-ups
 
-- [**WannaCry static analysis**](writeups/wannacry-static-analysis.md) — metadata spoofing, entropy, embedded-resource extraction, C2 config decoding and ransom-note recovery from a real, neutralized WannaCry sample in an isolated lab.
+- [**WannaCry static analysis**](writeups/wannacry-static-analysis.md) — metadata spoofing, entropy, embedded-resource extraction, C2 config decoding and ransom-note recovery from a real, live WannaCry sample, never executed, in an isolated lab.
 
 ## Learning path
 

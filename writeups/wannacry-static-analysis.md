@@ -8,11 +8,11 @@
 
 ## Objective
 
-Perform a hands-on static analysis of a real, neutralized WannaCry ransomware sample to understand its anti-analysis tricks, internal structure, and command-and-control (C2) configuration — without ever executing the payload on a network-connected machine.
+Perform a hands-on static analysis of a real, live WannaCry ransomware sample — never executed — to understand its anti-analysis tricks, internal structure, and command-and-control (C2) configuration.
 
 ## Lab setup
 
-The sample was downloaded and analyzed on an isolated Windows Server VM with no external network connectivity (host-only adapter, later fully disconnected), separated from the attacker VM used for earlier phishing exercises. This isolation guarantees that even if a sandbox-evasion trick triggered execution, the ransomware could not reach its C2 infrastructure or any other host.
+The sample was downloaded onto a Windows Server VM over its host-only network connection to the attacker VM, then the network adapter was fully disconnected before the archive was extracted or the binary was opened in any analysis tool. No static analysis step ran while the VM had any network path, internal or external, so a sandbox-evasion trick triggering execution could not have reached a C2 server or any other host.
 
 ## PE metadata and entropy analysis (PEStudio)
 
@@ -66,7 +66,6 @@ The recovered note displayed the full social-engineering structure used in the r
 - Entropy analysis is a fast, reliable static signal for packed/encrypted payloads before any disassembly is needed.
 - Embedded-resource extraction via archive tools (7-Zip) can bypass the lack of a dedicated export feature in a PE analysis tool.
 - A sample's hardcoded network indicators (onion addresses, URLs) are strong authenticity signals when they match public threat intelligence.
-- Always resolve file paths dynamically rather than hardcoding long hashes/identifiers — a transcription error in a 64-character SHA256-derived folder name cost significant debugging time chasing a phantom "file disappearing" issue that was never actually caused by the malware or by security software.
 
 ## Tools used
 
